@@ -2,3 +2,4 @@ Línea 1: Git guarda el historial del proyecto.
 Línea 2: Cada commit guarda el estado del proyecto.
 Línea 3: Las ramas permiten trabajar sin dañar main.
 Línea 4: Corrigiendo mensajes antes de hacer push.Línea 4: Corrigiendo mensajes antes de hacer push.
+Línea 5: Guardando avance temporal con stash.
